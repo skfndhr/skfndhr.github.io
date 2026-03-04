@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tech Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="scanline"></div>
+    <div class="overlay"></div>
+
+    <header>
+        <nav>
+            <div class="logo">&lt;MySpace /&gt;</div>
+            <ul class="nav-links">
+                <li><a href="#home" data-text="首页">首页</a></li>
+                <li><a href="#about" data-text="关于我">关于我</a></li>
+                <li><a href="#projects" data-text="项目展示">项目展示</a></li>
+                <li><a href="#friends" data-text="我的朋友">我的朋友</a></li>
+                <li><a href="#contact" data-text="联系方式">联系方式</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="glitch" data-text="你好，欢迎来到我的空间">你好，欢迎来到我的空间</h1>
+                <p class="subtitle">探索代码与未来的边界</p>
+                <div class="cta-group">
+                    <a href="#about" class="cta-btn cta-secondary">关于我</a>
+                    <a href="#projects" class="cta-btn">查看我的工作</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="cube">
+                    <div class="face front">C++</div>
+                    <div class="face back">Python</div>
+                    <div class="face right">Pytorch</div>
+                    <div class="face left">ML</div>
+                    <div class="face top">SQL</div>
+                    <div class="face bottom">HTML/CSS</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <h2 class="section-title" data-text="关于我">关于我</h2>
+            <div class="about-container">
+                <div class="about-text">
+                    <p class="subtitle">我是一名充满激情的开发者，专注于创造令人惊叹的数字体验。</p>
+                    <p class="subtitle">我喜欢探索新技术，解决复杂问题，并将创意转化为现实。</p>
+                    <div class="skills">
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Pytorch</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">ML</span>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="2">0</span>
+                        <span class="stat-label">年经验</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="5">0</span>
+                        <span class="stat-label">完成项目</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="10">0</span>
+                        <span class="stat-label">学习课程</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2 class="section-title" data-text="项目展示">项目展示</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <h3>Hotel Booking Platform</h3>
+                            <p>一个基于react的酒店预订平台</p>
+                        </div>
+                        <div class="card-back">
+                            <p>使用 Taro,React,Node.js,Express 构建。</p>
+                            <a href="https://github.com/skfndhr/Hotel_Booking_Platform_forCtrip" class="project-link" target="_blank">查看详情</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <h3>Reversi Game</h3>
+                            <p>一款基于蒙特卡洛树搜索的Reversi游戏</p>
+                        </div>
+                        <div class="card-back">
+                            <p>使用 Python 构建。</p>
+                            <a href="https://github.com/skfndhr/ReversiGame" class="project-link" target="_blank">查看详情</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <h3>BIMBase App</h3>
+                            <p>一个基于BIMBase的建筑风险识别插件</p>
+                        </div>
+                        <div class="card-back">
+                            <p>使用 Python, Pytorch, DETR 构建。</p>
+                            <a href="https://github.com/skfndhr/BIMBaseApp" class="project-link" target="_blank">查看详情</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="friends" class="section">
+            <h2 class="section-title" data-text="我的朋友">我的朋友</h2>
+            <div class="friends-list">
+                <a href="https://starwinks.github.io/" class="friend-card" target="_blank">
+                    <div class="friend-avatar">
+                        <img src="src/starwinks.png" alt="Starwinks">
+                    </div>
+                    <div class="friend-info">
+                        <h4>Starwinks</h4>
+                        <p>cube</p>
+                    </div>
+                </a>
+                <a href="https://github.com/miraclrmaker" class="friend-card" target="_blank">
+                    <div class="friend-avatar">
+                        <img src="src/miraclemaker.png" alt="Miraclrmaker">
+                    </div>
+                    <div class="friend-info">
+                        <h4>Miraclemaker</h4>
+                        <p>fps天才</p>
+                    </div>
+                </a>
+                <a href="https://github.com/skfndhr" class="friend-card" target="_blank">
+                    <div class="friend-avatar">
+                        <img src="src/skfndhr.png" alt="skfndhr">
+                    </div>
+                    <div class="friend-info">
+                        <h4>skfndhr</h4>
+                        <p>罗非鱼</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2 class="section-title" data-text="联系方式">联系方式</h2>
+            <div class="contact-container">
+                <div class="contact-grid">
+                    <a class="contact-item" href="https://github.com/skfndhr" target="_blank" rel="noopener">
+                        <span class="contact-icon">GitHub</span>
+                        <span class="contact-text">github.com/skfndhr</span>
+                    </a>
+                    <div class="contact-item">
+                        <span class="contact-icon">Email</span>
+                        <a class="contact-text">liufengyuan0521@whu.edu.cn</a>
+                    </div>
+                    <a class="contact-item" href="https://www.zhihu.com/people/feng-yuan-96-12" target="_blank" rel="noopener">
+                        <span class="contact-icon">知乎</span>
+                        <span class="contact-text">https://www.zhihu.com/people/feng-yuan-96-12</span>
+                    </a>
+                    <a class="contact-item" href="https://space.bilibili.com/449808186?spm_id_from=333.1007.0.0" target="_blank" rel="noopener">
+                        <span class="contact-icon">Bilibili</span>
+                        <span class="contact-text">https://space.bilibili.com/449808186?spm_id_from=333.1007.0.0</span>
+                    </a>
+                    <a class="contact-item" href="https://www.skfndhr.space/" target="_blank" rel="noopener">
+                        <span class="contact-icon">更多信息</span>
+                        <span class="contact-text">https://www.skfndhr.space/</span>
+                        <span class="contact-text">(building)</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Powered by skfndhr. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
